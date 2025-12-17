@@ -1,0 +1,64 @@
+{
+  "version": 1,
+  "generatedAt": "2024-01-01T00:00:00.000Z",
+  "repo": {
+    "owner": "example",
+    "repo": "target"
+  },
+  "workflows": [
+    {
+      "id": 123,
+      "name": "CI",
+      "path": ".github/workflows/ci.yml",
+      "state": "active",
+      "html_url": "https://github.com/example/target/actions/workflows/ci.yml"
+    }
+  ],
+  "runs": [
+    {
+      "id": 1111,
+      "name": "Sample run",
+      "workflow_id": 123,
+      "event": "push",
+      "status": "completed",
+      "conclusion": "success",
+      "created_at": "2024-01-01T00:00:00.000Z",
+      "updated_at": "2024-01-01T00:10:00.000Z",
+      "run_started_at": "2024-01-01T00:01:00.000Z",
+      "head_branch": "main",
+      "head_sha": "0123456789abcdef0123456789abcdef01234567",
+      "html_url": "https://github.com/example/target/actions/runs/1111"
+    }
+  ],
+  "environments": [
+    {
+      "name": "production",
+      "url": "https://github.com/example/target/environments/production",
+      "html_url": "https://github.com/example/target/environments/production"
+    }
+  ],
+  "deployments": [
+    {
+      "id": 1,
+      "environment": "production",
+      "created_at": "2024-01-01T00:20:00.000Z",
+      "sha": "0123456789abcdef0123456789abcdef01234567",
+      "ref": "refs/heads/main",
+      "creator": {
+        "login": "octobot",
+        "html_url": "https://github.com/octobot"
+      },
+      "statuses": [
+        {
+          "state": "success",
+          "created_at": "2024-01-01T00:21:00.000Z",
+          "updated_at": "2024-01-01T00:25:00.000Z",
+          "description": "Sample deployment succeeded",
+          "environment_url": "https://example.com",
+          "log_url": null,
+          "target_url": "https://example.com"
+        }
+      ]
+    }
+  ]
+}
